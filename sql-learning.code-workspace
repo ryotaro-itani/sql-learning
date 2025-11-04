@@ -1,0 +1,54 @@
+{
+  "folders": [
+    {
+      "path": ".",
+      "name": "SQL学習コンテンツ"
+    }
+  ],
+  "settings": {
+    // SQL学習コンテンツ用の設定
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    
+    // Markdown設定
+    "[markdown]": {
+      "editor.wordWrap": "on",
+      "editor.quickSuggestions": {
+        "comments": "on",
+        "strings": "on",
+        "other": "on"
+      }
+    },
+    
+    // SQLファイル設定
+    "[sql]": {
+      "editor.defaultFormatter": null,
+      "editor.formatOnSave": false
+    },
+    
+    // ファイル除外
+    "files.exclude": {
+      "**/*.db": true,
+      "**/*.db-shm": true,
+      "**/*.db-wal": true,
+      "**/.DS_Store": true
+    },
+    
+    // 検索除外
+    "search.exclude": {
+      "**/*.db": true,
+      "**/*.db-shm": true,
+      "**/*.db-wal": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "yzhang.markdown-all-in-one",
+      "bierner.markdown-preview-github-styles",
+      "cweijan.vscode-database-client2"
+    ]
+  }
+}
+
